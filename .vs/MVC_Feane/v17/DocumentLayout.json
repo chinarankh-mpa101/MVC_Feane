@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_feane\\mvc_feane\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|solutionrelative:mvc_feane\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_feane\\mvc_feane\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|solutionrelative:mvc_feane\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_feane\\mvc_feane\\views\\menu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|solutionrelative:mvc_feane\\views\\menu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_feane\\mvc_feane\\views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|solutionrelative:mvc_feane\\views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_feane\\mvc_feane\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|solutionrelative:mvc_feane\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_feane\\mvc_feane\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|solutionrelative:mvc_feane\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_feane\\mvc_feane\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|solutionrelative:mvc_feane\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_feane\\mvc_feane\\controllers\\aboutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|solutionrelative:mvc_feane\\controllers\\aboutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_feane\\mvc_feane\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25039B5B-9573-4C02-B4FA-D065A0D6748B}|MVC_Feane\\MVC_Feane.csproj|solutionrelative:mvc_feane\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 196,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVC_Feane\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVC_Feane\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAANUAAAAAAAAAAAAAACMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T23:22:24.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MVC_Feane\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MVC_Feane\\Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T22:46:27.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Views\\Menu\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_Feane\\Views\\Menu\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Views\\Menu\\Index.cshtml",
+              "RelativeToolTip": "MVC_Feane\\Views\\Menu\\Index.cshtml",
+              "ViewState": "AQIAAKwCAAAAAAAAAAAgwMMCAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T21:10:27.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Views\\About\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_Feane\\Views\\About\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Views\\About\\Index.cshtml",
+              "RelativeToolTip": "MVC_Feane\\Views\\About\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACEAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T21:10:16.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_Feane\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MVC_Feane\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAACEFAAAAAAAAAAAgwDUFAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T21:09:58.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AboutController.cs",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Controllers\\AboutController.cs",
+              "RelativeDocumentMoniker": "MVC_Feane\\Controllers\\AboutController.cs",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Controllers\\AboutController.cs",
+              "RelativeToolTip": "MVC_Feane\\Controllers\\AboutController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T21:07:07.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "MVC_Feane\\Controllers\\MenuController.cs",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "MVC_Feane\\Controllers\\MenuController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T21:06:41.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC_Feane\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVC_Feane\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T21:06:08.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Program.cs",
+              "RelativeDocumentMoniker": "MVC_Feane\\Program.cs",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Feane\\MVC_Feane\\Program.cs",
+              "RelativeToolTip": "MVC_Feane\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T21:03:17.699Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
